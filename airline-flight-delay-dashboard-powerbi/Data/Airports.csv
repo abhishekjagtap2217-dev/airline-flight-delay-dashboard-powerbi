@@ -1,0 +1,21 @@
+Airport_Code,Airport_Name,City,State,Latitude,Longitude
+ATL,Hartsfield-Jackson Atlanta,Atlanta,GA,33.6407,-84.4277
+DFW,Dallas/Fort Worth,Dallas,TX,32.8998,-97.0403
+DEN,Denver International,Denver,CO,39.8561,-104.6737
+ORD,Chicago O'Hare,Chicago,IL,41.9742,-87.9073
+LAX,Los Angeles International,Los Angeles,CA,33.9416,-118.4085
+JFK,John F. Kennedy,New York,NY,40.6413,-73.7781
+LGA,LaGuardia,New York,NY,40.7769,-73.874
+EWR,Newark Liberty,Newark,NJ,40.6895,-74.1745
+SFO,San Francisco International,San Francisco,CA,37.6213,-122.379
+SEA,Seattle-Tacoma,Seattle,WA,47.4502,-122.3088
+LAS,Harry Reid Las Vegas,Las Vegas,NV,36.084,-115.1537
+MCO,Orlando International,Orlando,FL,28.4312,-81.3081
+MIA,Miami International,Miami,FL,25.7959,-80.287
+BOS,Boston Logan,Boston,MA,42.3656,-71.0096
+PHX,Phoenix Sky Harbor,Phoenix,AZ,33.4342,-112.0116
+CLT,Charlotte Douglas,Charlotte,NC,35.2144,-80.9473
+MSP,Minneapolis-St Paul,Minneapolis,MN,44.8848,-93.2223
+DTW,Detroit Metropolitan,Detroit,MI,42.2162,-83.3554
+SLC,Salt Lake City,Salt Lake City,UT,40.7899,-111.9791
+PHL,Philadelphia International,Philadelphia,PA,39.8744,-75.2424
