@@ -1,0 +1,9 @@
+Airline_Code,Airline_Name,Airline_Type
+AA,American Airlines,Network
+DL,Delta Air Lines,Network
+UA,United Airlines,Network
+WN,Southwest Airlines,Low-Cost
+B6,JetBlue Airways,Low-Cost
+AS,Alaska Airlines,Network
+NK,Spirit Airlines,Ultra Low-Cost
+F9,Frontier Airlines,Ultra Low-Cost
